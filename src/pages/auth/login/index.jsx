@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import z from "zod";
-import InputField from "../../../components/ui/CustomInput";
+import InputField from "../../../components/ui/common/CustomInput";
 import toast from "react-hot-toast";
 
 const schema = z.object({
